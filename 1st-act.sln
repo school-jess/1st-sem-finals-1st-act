@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dataStructConsoleApp", "dataStructConsoleApp\dataStructConsoleApp.csproj", "{EBD92011-E5DA-44B2-B1DC-1DB4BF0AFECB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dataStructClassLib", "dataStructClassLib\dataStructClassLib.csproj", "{23C1E019-D874-4FFE-B844-4C2663922C3A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBD92011-E5DA-44B2-B1DC-1DB4BF0AFECB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBD92011-E5DA-44B2-B1DC-1DB4BF0AFECB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBD92011-E5DA-44B2-B1DC-1DB4BF0AFECB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBD92011-E5DA-44B2-B1DC-1DB4BF0AFECB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23C1E019-D874-4FFE-B844-4C2663922C3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23C1E019-D874-4FFE-B844-4C2663922C3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23C1E019-D874-4FFE-B844-4C2663922C3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23C1E019-D874-4FFE-B844-4C2663922C3A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
